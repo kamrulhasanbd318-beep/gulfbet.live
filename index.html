@@ -1,38 +1,31 @@
 <!doctype html>
-<html lang="en">
+<html lang="bn">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Gulfbet system administration portal">
-  <title>Gulfbet | Control Center</title>
-  <style>
-    :root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--line:#26354d;--text:#eef4ff;--muted:#9aabc4;--accent:#36c98f}
-    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-    header{display:flex;align-items:center;justify-content:space-between;padding:18px 5vw;border-bottom:1px solid var(--line);background:#0e1829}
-    .brand{font-size:20px;font-weight:750;letter-spacing:.2px}.brand span{color:var(--accent)}
-    .status{color:var(--accent);font-size:13px}.wrap{max-width:1100px;margin:36px auto;padding:0 22px}
-    h1{font-size:clamp(26px,4vw,38px);margin:0 0 8px}.intro{color:var(--muted);margin:0 0 26px}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
-    .card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:20px;min-height:145px}
-    .card h2{font-size:17px;margin:0 0 8px}.card p{color:var(--muted);margin:0}
-    .tag{display:inline-block;margin-top:18px;padding:5px 9px;border-radius:8px;background:#1b3040;color:#a8f0d1;font-size:12px}
-    .notice{margin-top:22px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;color:var(--muted);background:#101a2a}
-    footer{max-width:1100px;margin:30px auto;padding:0 22px 28px;color:#71839e;font-size:12px}
-  </style>
-</head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Gulfbet demo control center">
+<title>Gulfbet | Demo Portal</title>
+<style>
+:root{color-scheme:dark;--bg:#09111f;--panel:#121e31;--line:#293a53;--text:#f1f5fc;--muted:#9aabc1;--green:#43d6a0;--gold:#f4c65e}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#1c3850 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px max(5%,calc((100% - 1080px)/2));border-bottom:1px solid var(--line);background:#0a1423cc}
+.brand{font-size:20px;font-weight:850;letter-spacing:.5px}.brand span{color:var(--green)}.badge{background:#3a2e12;color:var(--gold);padding:5px 11px;border-radius:20px;font-size:12px;font-weight:800}
+main{max-width:1080px;margin:55px auto;padding:0 22px}.eyebrow{color:var(--green);font-size:12px;font-weight:800;letter-spacing:2px}h1{font-size:clamp(30px,6vw,48px);line-height:1.15;margin:12px 0}.lead{color:var(--muted);max-width:650px;margin:0 0 28px}
+.notice{padding:15px 17px;border:1px solid #705a2c;background:#282212;color:#f5dfa4;border-radius:12px;margin:25px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:26px}.card{display:block;text-decoration:none;color:inherit;background:linear-gradient(145deg,#16253b,#101a2b);border:1px solid var(--line);border-radius:16px;padding:22px;transition:.2s}.card:hover{transform:translateY(-3px);border-color:var(--green)}.icon{font-size:25px}.card h2{font-size:18px;margin:12px 0 6px}.card p{color:var(--muted);margin:0 0 16px}.go{color:var(--green);font-weight:750;font-size:13px}
+footer{max-width:1080px;margin:45px auto 0;padding:22px;color:#71839b;border-top:1px solid var(--line);font-size:12px}
+</style></head>
 <body>
-  <header><div class="brand">GULFBET <span>CONTROL</span></div><div class="status">● System shell</div></header>
-  <main class="wrap">
-    <h1>Control Center</h1>
-    <p class="intro">A starter workspace for authorized administration and system oversight.</p>
-    <section class="grid" aria-label="Administration modules">
-      <article class="card"><h2>Access &amp; Roles</h2><p>Plan role-based access and administrator permissions.</p><span class="tag">Setup required</span></article>
-      <article class="card"><h2>System Overview</h2><p>Central place for service health and configuration status.</p><span class="tag">Placeholder</span></article>
-      <article class="card"><h2>Audit Log</h2><p>Prepare a traceable record of administrative changes.</p><span class="tag">Setup required</span></article>
-      <article class="card"><h2>Security Settings</h2><p>Plan secure sessions, account protection, and recovery controls.</p><span class="tag">Setup required</span></article>
-    </section>
-    <div class="notice">Starter interface only. No authentication, database, payments, betting, or live operational actions are connected.</div>
-  </main>
-  <footer>Gulfbet Control Center · Initial interface scaffold</footer>
-</body>
-</html>
+<header><div class="brand">GULFBET <span>DEMO</span></div><span class="badge">নমুনা সংস্করণ</span></header>
+<main>
+<div class="eyebrow">DEMO CONTROL PORTAL</div>
+<h1>স্বাগতম Gulfbet Demo-তে</h1>
+<p class="lead">এটি একটি নমুনা ওয়েব ইন্টারফেস। নিচের প্যানেলগুলো খুলে ডিজাইন ও নেভিগেশন পরীক্ষা করতে পারবেন।</p>
+<div class="notice"><b>গুরুত্বপূর্ণ:</b> এটি শুধুই ডেমো। কোনো বাস্তব অ্যাকাউন্ট, লগইন, টাকা, পেমেন্ট, বেটিং বা সার্ভার কার্যক্রম চালু নেই। সব তথ্য কাল্পনিক।</div>
+<section class="grid">
+<a class="card" href="demo.html"><div class="icon">📊</div><h2>Demo Dashboard</h2><p>নমুনা পরিসংখ্যান, ব্যবহারকারী তালিকা ও কার্যক্রম দেখুন।</p><span class="go">ড্যাশবোর্ড খুলুন →</span></a>
+<a class="card" href="admin.html"><div class="icon">🛡️</div><h2>Admin Panel Preview</h2><p>সাধারণ অ্যাডমিন প্যানেলের UI নমুনা দেখুন।</p><span class="go">অ্যাডমিন প্যানেল খুলুন →</span></a>
+<a class="card" href="super-admin.html"><div class="icon">⚙️</div><h2>Super Admin Preview</h2><p>সিস্টেম সেটিংস ও রোল ব্যবস্থাপনার UI নমুনা দেখুন।</p><span class="go">সুপার অ্যাডমিন খুলুন →</span></a>
+</section>
+</main>
+<footer>Gulfbet Demo Portal · Static preview only · Not for production use</footer>
+</body></html>
