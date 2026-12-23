@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gulfbet Demo Control Center</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#121d30;--muted:#91a0b8;--line:#263650;--accent:#36c99a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eef4ff;font:15px system-ui,Arial,sans-serif}
+header{padding:20px 5%;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-size:20px;font-weight:750}.demo{color:#101b2a;background:#f6c453;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:800}
+main{max-width:1100px;margin:auto;padding:28px 5%}.muted{color:var(--muted)}h1{font-size:26px;margin:0 0 8px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:24px 0}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.k{font-size:13px;color:var(--muted)}.v{font-size:27px;font-weight:750;margin-top:8px}
+section{margin-top:26px}h2{font-size:18px}table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:12px;overflow:hidden}th,td{text-align:left;padding:13px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-size:12px}
+.status{color:var(--accent)}.notice{border:1px solid #735b27;background:#2b2414;color:#f5d88f;padding:14px;border-radius:12px;line-height:1.55}
+button{background:var(--accent);color:#062016;border:0;border-radius:8px;padding:9px 13px;font-weight:700;cursor:pointer}
+footer{padding:25px 5%;color:var(--muted);border-top:1px solid var(--line);font-size:12px}
+@media(max-width:600px){th,td{padding:10px 7px;font-size:12px}.v{font-size:23px}}
+</style></head>
+<body>
+<header><div class="brand">GULFBET <span class="muted">Control Center</span></div><span class="demo">DEMO MODE</span></header>
+<main>
+<h1>ডেমো ড্যাশবোর্ড</h1><p class="muted">নমুনা ডেটা দিয়ে কন্ট্রোল প্যানেলের UI পরীক্ষা করুন।</p>
+<div class="notice"><b>শুধু প্রদর্শন:</b> এখানে দেখানো সব সংখ্যা ও অ্যাকাউন্ট কাল্পনিক। কোনো বাস্তব ব্যবহারকারী, টাকা, পেমেন্ট বা বেটিং কার্যক্রম যুক্ত নেই।</div>
+<div class="grid">
+<div class="card"><div class="k">নমুনা ব্যবহারকারী</div><div class="v">1,248</div></div>
+<div class="card"><div class="k">সক্রিয় সেশন</div><div class="v">36</div></div>
+<div class="card"><div class="k">সিস্টেম অবস্থা</div><div class="v status">স্বাভাবিক</div></div>
+<div class="card"><div class="k">সাম্প্রতিক অ্যালার্ট</div><div class="v">2</div></div>
+</div>
+<section><h2>ডেমো ব্যবহারকারী তালিকা</h2><table><thead><tr><th>নাম</th><th>রোল</th><th>অবস্থা</th><th>শেষ লগইন</th></tr></thead><tbody>
+<tr><td>Demo Super Admin</td><td>Super Admin</td><td class="status">সক্রিয়</td><td>আজ, 09:40</td></tr>
+<tr><td>Demo Manager</td><td>Admin</td><td class="status">সক্রিয়</td><td>আজ, 09:12</td></tr>
+<tr><td>Demo Viewer</td><td>Viewer</td><td>নিষ্ক্রিয়</td><td>গতকাল</td></tr>
+</tbody></table></section>
+<section><h2>সিস্টেম কার্যক্রম</h2><table><thead><tr><th>সময়</th><th>ইভেন্ট</th><th>ফলাফল</th></tr></thead><tbody>
+<tr><td>09:40</td><td>ডেমো অ্যাডমিন লগইন</td><td class="status">সফল</td></tr>
+<tr><td>09:22</td><td>সেটিংস পৃষ্ঠা দেখা</td><td class="status">সফল</td></tr>
+<tr><td>08:55</td><td>নমুনা অ্যালার্ট তৈরি</td><td>পরীক্ষামূলক</td></tr>
+</tbody></table></section>
+<section><h2>ডেমো অ্যাকশন</h2><div class="card"><p class="muted">এই বাটনটি শুধু UI পরীক্ষা করে; কোনো সার্ভার বা ডেটা পরিবর্তন করে না।</p><button onclick="document.getElementById('msg').textContent='ডেমো পরীক্ষা সফল হয়েছে। কোনো বাস্তব ডেটা পরিবর্তন হয়নি।'">ডেমো পরীক্ষা</button><p id="msg" class="status" aria-live="polite"></p></div></section>
+</main><footer>Gulfbet Demo Control Center · Sample data only · Not connected to a production backend</footer>
+</body></html>
